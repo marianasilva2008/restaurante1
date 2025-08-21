@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio - Restaurante Sabor & Arte</title>
+  <style>
+    /* Reset e base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fffdf7;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    /* Cabeçalho */
+    header {
+      background: #8B0000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #FFD700;
+    }
+
+    /* Conteúdo principal */
+    main.cardapio {
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .cardapio h2 {
+      font-size: 2.8em;
+      color: #8B0000;
+      margin-bottom: 40px;
+    }
+
+    .pratos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .prato {
+      width: 300px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeInUp 0.6s ease forwards;
+      opacity: 0;
+    }
+
+    .prato:nth-child(1) { animation-delay: 0.2s; }
+    .prato:nth-child(2) { animation-delay: 0.4s; }
+
+    .prato:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .prato img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .prato h3 {
+      color: #8B0000;
+      font-size: 1.3em;
+      margin-bottom: 10px;
+    }
+
+    .prato p {
+      font-size: 1em;
+      color: #555;
+    }
+
+    /* Rodapé */
+    footer {
+      background: #8B0000;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    /* Animação */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .pratos {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sabor & Arte</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Cardápio</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="reservas.html">Reservas</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="cardapio">
+    <h2>Nosso Cardápio</h2>
+    <div class="pratos">
+      <div class="prato">
+        <img src="img/R.jpg" alt="Risoto de camarão com ervas frescas">
+        <h3>Risoto de Camarão</h3>
+        <p>Arroz cremoso preparado com camarões frescos e ervas finas, servido com um toque de limão siciliano.</p>
+      </div>
+      <div class="prato">
+        <img src="img/SES-top-sirloin-cap-or-picanha-p2-4119892-Hero-01-eea7e4260a684446ac0661a69959f2c1.jpg" alt="Picanha grelhada com acompanhamentos">
+        <h3>Picanha Grelhada</h3>
+        <p>Corte nobre grelhado ao ponto, acompanhado de arroz branco, farofa crocante e vinagrete especial.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Restaurante Sabor & Arte. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
